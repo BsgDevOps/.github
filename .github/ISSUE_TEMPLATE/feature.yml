@@ -1,64 +1,73 @@
-name: Nueva funcionalidad
-description: Implementar una nueva funcionalidad
-title: 'feat: '
+name: Nuevo requerimiento
+description: Registrar una nueva funcionalidad
+title: "feat: "
 type: Feature
+assignees:
+  required: true
+
 body:
-- type: markdown
-  attributes:
-    value: '**Título:** `feat: <Modulo> - <Descripcion>`
+  - type: markdown
+    attributes:
+      value: |
+        ## 1. Información del requerimiento
 
+  - type: input
+    id: area
+    attributes:
+      label: Área solicitante
+      placeholder: Ej. Planificación
+    validations:
+      required: true
 
-      En español, sin tildes ni emojis, descripción de 3 a 7 palabras y sin número de issue.'
-- type: textarea
-  id: contexto
-  attributes:
-    label: Contexto
-    description: Explicar la necesidad, el problema o la motivación.
-  validations:
-    required: true
-- type: textarea
-  id: documento
-  attributes:
-    label: Documento de requerimiento
-    description: Indicar área solicitante y enlace al documento original, si aplica.
-  validations:
-    required: false
-- type: textarea
-  id: solucion
-  attributes:
-    label: Solución propuesta
-    description: Describir la solución acordada tras el entendimiento del requerimiento.
-  validations:
-    required: true
-- type: textarea
-  id: alcance
-  attributes:
-    label: Alcance
-    description: Indicar qué incluye y qué no incluye el cambio.
-  validations:
-    required: true
-- type: textarea
-  id: criterios
-  attributes:
-    label: Criterios de aceptación
-    description: Registrar criterios verificables utilizando casillas Markdown.
-    placeholder: '- [ ] Criterio 1
+  - type: input
+    id: solicitante
+    attributes:
+      label: Solicitante
+      placeholder: Nombre del solicitante
+    validations:
+      required: true
 
-      - [ ] Criterio 2'
-  validations:
-    required: true
-- type: textarea
-  id: dependencias
-  attributes:
-    label: Dependencias
-    description: Indicar issues relacionadas, contratos API, cambios de datos y orden de integración. Escribir No
-      aplica si no existen.
-  validations:
-    required: true
-- type: textarea
-  id: principal
-  attributes:
-    label: Issue principal
-    description: Referencia organizacion/repositorio#numero, si es una subissue técnica.
-  validations:
-    required: false
+  - type: input
+    id: modulo
+    attributes:
+      label: Módulo
+      placeholder: Ej. Programa General
+    validations:
+      required: true
+
+  - type: input
+    id: documento
+    attributes:
+      label: Documento de requerimiento
+      placeholder: Enlace al documento
+    validations:
+      required: false
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: 2. Descripción funcional
+      description: Describir la necesidad identificada y el comportamiento esperado.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solucion
+    attributes:
+      label: 3. Solución propuesta
+      description: Describir la solución acordada después de la reunión de entendimiento con el área solicitante.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alcance
+    attributes:
+      label: 4. Alcance
+      value: |
+        ### Incluye
+        -
+
+        ### No incluye
+        -
+    validations:
+      required: false
