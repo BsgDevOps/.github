@@ -1,31 +1,36 @@
----
 name: Nuevo requerimiento
-about: Implementación de una nueva funcionalidad
-title: 'feat: '
-labels: feature
-assignees: ''
----
+description: Implementación de una nueva funcionalidad
+title: "feat: "
+type: Feature
 
-## 1. Información del requerimiento
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción del requerimiento
+      value: |
+        ## 1. Información del requerimiento
 
-- Área solicitante:
-- Solicitante:
-- Módulo:
-- Documento de requerimiento:
+        - Área solicitante:
+        - Solicitante:
+        - Módulo:
+        - Documento de requerimiento:
 
-## 2. Descripción funcional
+        ## 2. Descripción funcional
 
-Describir la necesidad identificada y el comportamiento esperado.
+        Describir la necesidad identificada y el comportamiento esperado.
 
-## 3. Solución propuesta
+        ## 3. Solución propuesta
 
-Describir la solución acordada después de la reunión
-de entendimiento con el área solicitante.
+        Describir la solución acordada después de la reunión
+        de entendimiento con el área solicitante.
 
-## 4. Alcance
+        ## 4. Alcance
 
-### Incluye
--
+        ### Incluye
+        -
 
-### No incluye
--
+        ### No incluye
+        -
+    validations:
+      required: true
