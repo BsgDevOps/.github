@@ -1,80 +1,31 @@
+---
 name: Nuevo requerimiento
-description: Registrar una nueva funcionalidad
-title: "feat: "
-type: Feature
+about: Implementación de una nueva funcionalidad
+title: 'feat: '
+labels: feature
+assignees: ''
+---
 
-body:
-  - type: markdown
-    attributes:
-      value: |
-        ## 1. Información del requerimiento
+## 1. Información del requerimiento
 
-  - type: input
-    id: area
-    attributes:
-      label: Área solicitante
-      placeholder: Ej. Planificación
-    validations:
-      required: true
+- Área solicitante:
+- Solicitante:
+- Módulo:
+- Documento de requerimiento:
 
-  - type: input
-    id: solicitante
-    attributes:
-      label: Solicitante
-      placeholder: Nombre del solicitante
-    validations:
-      required: true
+## 2. Descripción funcional
 
-  - type: input
-    id: modulo
-    attributes:
-      label: Módulo
-      placeholder: Ej. Programa General
-    validations:
-      required: true
+Describir la necesidad identificada y el comportamiento esperado.
 
-  - type: input
-    id: documento
-    attributes:
-      label: Documento de requerimiento
-      placeholder: Enlace al documento
-    validations:
-      required: false
+## 3. Solución propuesta
 
-  - type: input
-    id: responsable
-    attributes:
-      label: Responsable asignado
-      description: Indicar el usuario y seleccionarlo en Assignees.
-      placeholder: "@usuario-github"
-    validations:
-      required: true
+Describir la solución acordada después de la reunión
+de entendimiento con el área solicitante.
 
-  - type: textarea
-    id: descripcion
-    attributes:
-      label: 2. Descripción funcional
-      description: Describir la necesidad identificada y el comportamiento esperado.
-    validations:
-      required: true
+## 4. Alcance
 
-  - type: textarea
-    id: solucion
-    attributes:
-      label: 3. Solución propuesta
-      description: Describir la solución acordada después de la reunión de entendimiento con el área solicitante.
-    validations:
-      required: false
+### Incluye
+-
 
-  - type: textarea
-    id: alcance
-    attributes:
-      label: 4. Alcance
-      placeholder: |
-        ### Incluye
-        -
-
-        ### No incluye
-        -
-    validations:
-      required: false
+### No incluye
+-
