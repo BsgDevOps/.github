@@ -1,0 +1,57 @@
+name: Mejora de rendimiento
+description: Optimizar el rendimiento
+title: 'perf: '
+type: Task
+body:
+- type: markdown
+  attributes:
+    value: '**Título:** `perf: <Modulo> - <Descripcion>`
+
+
+      En español, sin tildes ni emojis, descripción de 3 a 7 palabras y sin número de issue.'
+- type: textarea
+  id: contexto
+  attributes:
+    label: Contexto
+    description: Explicar la necesidad, el problema o la motivación.
+  validations:
+    required: true
+- type: textarea
+  id: metricas
+  attributes:
+    label: Métricas de rendimiento
+    description: Indicar medición actual y objetivo verificable.
+  validations:
+    required: true
+- type: textarea
+  id: alcance
+  attributes:
+    label: Alcance
+    description: Indicar qué incluye y qué no incluye el cambio.
+  validations:
+    required: true
+- type: textarea
+  id: criterios
+  attributes:
+    label: Criterios de aceptación
+    description: Registrar criterios verificables utilizando casillas Markdown.
+    placeholder: '- [ ] Criterio 1
+
+      - [ ] Criterio 2'
+  validations:
+    required: true
+- type: textarea
+  id: dependencias
+  attributes:
+    label: Dependencias
+    description: Indicar issues relacionadas, contratos API, cambios de datos y orden de integración. Escribir No
+      aplica si no existen.
+  validations:
+    required: true
+- type: textarea
+  id: principal
+  attributes:
+    label: Issue principal
+    description: Referencia organizacion/repositorio#numero, si es una subissue técnica.
+  validations:
+    required: false

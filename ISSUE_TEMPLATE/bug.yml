@@ -1,0 +1,78 @@
+name: Correccion de error
+description: Corregir un comportamiento incorrecto
+title: 'fix: '
+type: Bug
+body:
+- type: markdown
+  attributes:
+    value: '**Título:** `fix: <Modulo> - <Descripcion>`
+
+
+      En español, sin tildes ni emojis, descripción de 3 a 7 palabras y sin número de issue.'
+- type: textarea
+  id: contexto
+  attributes:
+    label: Contexto
+    description: Explicar la necesidad, el problema o la motivación.
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Comportamiento actual
+    description: Describir el error observado.
+  validations:
+    required: true
+- type: textarea
+  id: esperado
+  attributes:
+    label: Comportamiento esperado
+    description: Describir el resultado correcto.
+  validations:
+    required: true
+- type: textarea
+  id: reproduccion
+  attributes:
+    label: Pasos para reproducir
+    description: Indicar los pasos y el entorno.
+  validations:
+    required: true
+- type: textarea
+  id: evidencias
+  attributes:
+    label: Evidencias
+    description: Adjuntar capturas o registros sin información sensible.
+  validations:
+    required: false
+- type: textarea
+  id: alcance
+  attributes:
+    label: Alcance
+    description: Indicar qué incluye y qué no incluye el cambio.
+  validations:
+    required: true
+- type: textarea
+  id: criterios
+  attributes:
+    label: Criterios de aceptación
+    description: Registrar criterios verificables utilizando casillas Markdown.
+    placeholder: '- [ ] Criterio 1
+
+      - [ ] Criterio 2'
+  validations:
+    required: true
+- type: textarea
+  id: dependencias
+  attributes:
+    label: Dependencias
+    description: Indicar issues relacionadas, contratos API, cambios de datos y orden de integración. Escribir No
+      aplica si no existen.
+  validations:
+    required: true
+- type: textarea
+  id: principal
+  attributes:
+    label: Issue principal
+    description: Referencia organizacion/repositorio#numero, si es una subissue técnica.
+  validations:
+    required: false
