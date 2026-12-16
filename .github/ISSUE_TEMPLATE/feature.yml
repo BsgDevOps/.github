@@ -2,8 +2,6 @@ name: Nuevo requerimiento
 description: Registrar una nueva funcionalidad
 title: "feat: "
 type: Feature
-assignees:
-  required: true
 
 body:
   - type: markdown
@@ -43,6 +41,15 @@ body:
     validations:
       required: false
 
+  - type: input
+    id: responsable
+    attributes:
+      label: Responsable asignado
+      description: Indicar el usuario y seleccionarlo en Assignees.
+      placeholder: "@usuario-github"
+    validations:
+      required: true
+
   - type: textarea
     id: descripcion
     attributes:
@@ -63,7 +70,7 @@ body:
     id: alcance
     attributes:
       label: 4. Alcance
-      value: |
+      placeholder: |
         ### Incluye
         -
 
