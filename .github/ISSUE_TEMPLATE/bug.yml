@@ -1,78 +1,46 @@
 name: Correccion de error
 description: Corregir un comportamiento incorrecto
-title: 'fix: '
+title: "fix: "
 type: Bug
+
 body:
-- type: markdown
-  attributes:
-    value: '**Título:** `fix: <Modulo> - <Descripcion>`
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción del error
+      value: |
+        ## 1. Información del error
 
+        - Ticket o incidencia (si aplica):
+        - Módulo:
+        - Entorno:
 
-      En español, sin tildes ni emojis, descripción de 3 a 7 palabras y sin número de issue.'
-- type: textarea
-  id: contexto
-  attributes:
-    label: Contexto
-    description: Explicar la necesidad, el problema o la motivación.
-  validations:
-    required: true
-- type: textarea
-  id: actual
-  attributes:
-    label: Comportamiento actual
-    description: Describir el error observado.
-  validations:
-    required: true
-- type: textarea
-  id: esperado
-  attributes:
-    label: Comportamiento esperado
-    description: Describir el resultado correcto.
-  validations:
-    required: true
-- type: textarea
-  id: reproduccion
-  attributes:
-    label: Pasos para reproducir
-    description: Indicar los pasos y el entorno.
-  validations:
-    required: true
-- type: textarea
-  id: evidencias
-  attributes:
-    label: Evidencias
-    description: Adjuntar capturas o registros sin información sensible.
-  validations:
-    required: false
-- type: textarea
-  id: alcance
-  attributes:
-    label: Alcance
-    description: Indicar qué incluye y qué no incluye el cambio.
-  validations:
-    required: true
-- type: textarea
-  id: criterios
-  attributes:
-    label: Criterios de aceptación
-    description: Registrar criterios verificables utilizando casillas Markdown.
-    placeholder: '- [ ] Criterio 1
+        ## 2. Descripción del problema
 
-      - [ ] Criterio 2'
-  validations:
-    required: true
-- type: textarea
-  id: dependencias
-  attributes:
-    label: Dependencias
-    description: Indicar issues relacionadas, contratos API, cambios de datos y orden de integración. Escribir No
-      aplica si no existen.
-  validations:
-    required: true
-- type: textarea
-  id: principal
-  attributes:
-    label: Issue principal
-    description: Referencia organizacion/repositorio#numero, si es una subissue técnica.
-  validations:
-    required: false
+        Describir el comportamiento actual, el comportamiento
+        esperado y los pasos para reproducir el error.
+
+        ## 3. Solución propuesta
+
+        Describir la causa identificada y la corrección
+        técnica que se realizará.
+
+        ## 4. Alcance
+
+        ### Incluye
+        -
+
+        ### No incluye
+        -
+
+        ## 5. Validación
+
+        Describir cómo se verificará que el error fue
+        corregido sin afectar otras funcionalidades.
+
+        ## 6. Consideraciones adicionales
+
+        Indicar, si aplica, evidencias, dependencias,
+        issues relacionadas o issue principal.
+    validations:
+      required: false
