@@ -1,92 +1,38 @@
 name: Correccion urgente
-description: Resolver una incidencia urgente en produccion
-title: 'hotfix: '
+description: Resolución de una incidencia urgente en producción
+title: "hotfix: "
 type: Bug
+
 body:
-- type: markdown
-  attributes:
-    value: '**Título:** `hotfix: <Modulo> - <Descripcion>`
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción de la incidencia
+      value: |
+        ## 1. Información de la incidencia
 
+        - Ticket o incidencia:
+        - Área afectada:
+        - Módulo:
 
-      En español, sin tildes ni emojis, descripción de 3 a 7 palabras y sin número de issue.'
-- type: textarea
-  id: contexto
-  attributes:
-    label: Contexto
-    description: Explicar la necesidad, el problema o la motivación.
-  validations:
-    required: true
-- type: textarea
-  id: actual
-  attributes:
-    label: Comportamiento actual
-    description: Describir el error observado.
-  validations:
-    required: true
-- type: textarea
-  id: esperado
-  attributes:
-    label: Comportamiento esperado
-    description: Describir el resultado correcto.
-  validations:
-    required: true
-- type: textarea
-  id: reproduccion
-  attributes:
-    label: Pasos para reproducir
-    description: Indicar los pasos y el entorno.
-  validations:
-    required: true
-- type: textarea
-  id: evidencias
-  attributes:
-    label: Evidencias
-    description: Adjuntar capturas o registros sin información sensible.
-  validations:
-    required: false
-- type: textarea
-  id: impacto
-  attributes:
-    label: Impacto en producción
-    description: Indicar servicios afectados y urgencia.
-  validations:
-    required: true
-- type: textarea
-  id: rollback
-  attributes:
-    label: Plan de reversión
-    description: Describir cómo revertir el cambio si falla.
-  validations:
-    required: true
-- type: textarea
-  id: alcance
-  attributes:
-    label: Alcance
-    description: Indicar qué incluye y qué no incluye el cambio.
-  validations:
-    required: true
-- type: textarea
-  id: criterios
-  attributes:
-    label: Criterios de aceptación
-    description: Registrar criterios verificables utilizando casillas Markdown.
-    placeholder: '- [ ] Criterio 1
+        ## 2. Descripción del problema
 
-      - [ ] Criterio 2'
-  validations:
-    required: true
-- type: textarea
-  id: dependencias
-  attributes:
-    label: Dependencias
-    description: Indicar issues relacionadas, contratos API, cambios de datos y orden de integración. Escribir No
-      aplica si no existen.
-  validations:
-    required: true
-- type: textarea
-  id: principal
-  attributes:
-    label: Issue principal
-    description: Referencia organizacion/repositorio#numero, si es una subissue técnica.
-  validations:
-    required: false
+        Describir brevemente el problema reportado por el
+        usuario final y su impacto en producción.
+
+        ## 3. Solución
+
+        Describir la causa identificada y la corrección
+        técnica realizada o propuesta.
+
+        ## 4. Validación
+
+        Describir cómo se verificará que la incidencia
+        fue resuelta correctamente.
+
+        ## 5. Consideraciones adicionales
+
+        Indicar, si aplica, dependencias, evidencias,
+        issues relacionadas o plan de reversión.
+    validations:
+      required: false
